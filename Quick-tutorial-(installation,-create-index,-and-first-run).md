@@ -33,12 +33,14 @@ createindex.cwl https://raw.githubusercontent.com/yyoshiaki/VIRTUS/master/workfl
 
 VIRTUS has a great wrapper for multiple samples. The input is a comma-separated text file or CSV file. The first column is arbitral sample names, the second is SRR id, or fastq files (when you specify `--fastq` option). Note that `--fastq` requires the suffix removed file names. Refer to the documentation in more detail.  The third column is the sequence layout (SE or PE), and the Fourth is groups. Let's create an example csv file (or [download it](https://raw.githubusercontent.com/yyoshiaki/VIRTUS/master/wrapper/input.csv)).
 
-`input.csv`
-
-|  name  |  SRR |  Layout  | Group | ... |
-| ---- | ---- | - | - | - |
-|  test1  | SRR9856913 | PE | infected | ...|
-|  test2  |  SRR9856914  | PE  | Mock | ... |
+input.csv
+```
+Name,SRR,Layout,Group
+Flu_1,SRR9856912,PE,H3N2
+Flu_2,SRR9856913,PE,H3N2
+Ctrl_1,SRR9856914,PE,Mock
+Ctrl_2,SRR9856915,PE,Mock
+```
 
 Then, run this (edit DIR_INDEX_ROOT).
 
