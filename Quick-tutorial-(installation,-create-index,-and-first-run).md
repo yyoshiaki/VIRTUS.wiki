@@ -40,7 +40,7 @@ VIRTUS has a great wrapper for multiple samples. The input is a comma-separated 
 |  test1  | SRR9856913 | PE | infected | ...|
 |  test2  |  SRR9856914  | PE  | Mock | ... |
 
-Then, run this.
+Then, run this (edit DIR_INDEX_ROOT).
 
 ```
 DIR_INDEX_ROOT=/dir/to/indeices/created/
