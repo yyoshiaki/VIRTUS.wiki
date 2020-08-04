@@ -26,7 +26,7 @@ You can add `./VIRTUS/bin` to `PATH` in `.zshrc` or `.bashrc` etc.
 just run the code below. A set of indices will be created in your current directory.
 
 ```
-createindex.cwl createindex.job.yaml
+createindex.cwl https://raw.githubusercontent.com/yyoshiaki/VIRTUS/master/workflow/createindex.job.yaml
 ```
 
 ## First run
