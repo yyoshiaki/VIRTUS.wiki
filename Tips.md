@@ -1,5 +1,3 @@
-## tips
-
 - cwltool may occupy all the system disk by tmp directory. If you suspect the situation, check `/tmp` or avoid by cwltool's option. The example is below. You can also delete the dir by `--rm-tmpdir`.
 
 ```
