@@ -1,6 +1,6 @@
 ## createindex.cwl (execute only once)
 
-`VIRTUS/workflow`
+Fetch reference data and create indexes for VIRTUS. Located in `VIRTUS/workflow`.
 
 ```
 usage: createindex.cwl [-h] --url_virus URL_VIRUS
@@ -38,9 +38,9 @@ optional arguments:
 
 virus fasta is from [VirTect](https://github.com/WGLab/VirTect).
 
-## createindex_singlevirus.cwl (execute only once)
+## createindex_singlevirus.cwl (execute only once, optional)
 
-`VIRTUS/workflow`
+Create indexes for VIRTUSE.singlevirus. This command requires the viral genome fasta file and viral transcripts fasta file. Located in `VIRTUS/workflow`.
 
 ```
 usage: createindex_singlevirus.cwl [-h] --dir_name_STAR DIR_NAME_STAR
@@ -76,7 +76,7 @@ We recommend you to download fasta files for viruses from [NCBI](https://www.ncb
 
 ## VIRTUS.PE.cwl
 
-`VIRTUS/workflow`
+The main VIRTUS pipeline for paired-end RNA-seq. Located in `VIRTUS/workflow`.
 
 ```
 usage: ./VIRTUS.PE.cwl [-h] --fastq2 FASTQ2 --fastq1 FASTQ1 
@@ -141,7 +141,7 @@ example2
 
 ## VIRTUS.SE.cwl
 
-`VIRTUS/workflow`
+The main VIRTUS pipeline for single-end RNA-seq. Located in `VIRTUS/workflow`.
 
 ```
 usage: ./VIRTUS.SE.cwl [-h] --fastq FASTQ 
@@ -190,7 +190,7 @@ example2
 
 ## VIRTUS.PE.singlevirus.cwl
 
-`VIRTUS/workflow`
+The pipeline for the genome mapping and gene quantification for a specified virus by paired-end RNA-seq. Users need to run VIRTUS.PE.cwl beforehand. Located in `VIRTUS/workflow`.
 
 ```
 usage: ./VIRTUS.PE.singlevirus.cwl [-h] --fq2_unmapped FQ2_UNMAPPED
@@ -241,7 +241,7 @@ example2
 
 ## VIRTUS.SE.singlevirus.cwl
 
-`VIRTUS/workflow`
+The pipeline for the genome mapping and gene quantification for a specified virus by single-end RNA-seq. Users need to run VIRTUS.PE.cwl beforehand. Located in `VIRTUS/workflow`.
 
 ```
 usage: ./VIRTUS.SE.singlevirus.cwl [-h] --fq_unmapped FQ_UNMAPPED
