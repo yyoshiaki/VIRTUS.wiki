@@ -2,7 +2,7 @@
 
 - python3
 - cwltool `pip install cwlref-runner` 
-- docker (alternatively, you can use udocker when you have no root privileges. See [Tips section](https://github.com/yyoshiaki/VIRTUS#tips).)
+- docker (alternatively, you can use udocker or `--no-container` mode when you have no root privileges. See [Tips section](https://github.com/yyoshiaki/VIRTUS#tips).)
 - STAR requires about 37Gb RAM.
 
 ## Install
