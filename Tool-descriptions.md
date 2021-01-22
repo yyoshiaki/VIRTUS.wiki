@@ -103,7 +103,7 @@ optional arguments:
   --genomeDir_virus GENOMEDIR_VIRUS
   --salmon_quantdir_human SALMON_QUANTDIR_HUMAN
   --salmon_index_human SALMON_INDEX_HUMAN
-  --hit_cutoff HIT_CUTOFF
+  --hit_cutoff HIT_CUTOFF default : 400.
   --kz_threshold KZ_THRESHOLD default : 0.1.
 ```
 
@@ -348,7 +348,7 @@ usage: VIRTUS_wrapper.py [-h] --VIRTUSDir VIRTUSDIR --genomeDir_human
                          --salmon_index_human SALMON_INDEX_HUMAN
                          [--salmon_quantdir_human SALMON_QUANTDIR_HUMAN]
                          [--outFileNamePrefix_human OUTFILENAMEPREFIX_HUMAN]
-                         [--nthreads NTHREADS] [-s SUFFIX_SE]
+                         [--nthreads NTHREADS] [--hit_cutoff HIT_CUTOFF] [-s SUFFIX_SE]
                          [-s1 SUFFIX_PE_1] [-s2 SUFFIX_PE_2] [--fastq]
                          input_path
 
@@ -364,6 +364,7 @@ optional arguments:
   --salmon_quantdir_human SALMON_QUANTDIR_HUMAN
   --outFileNamePrefix_human OUTFILENAMEPREFIX_HUMAN
   --nthreads NTHREADS
+  --hit_cutoff HIT_CUTOFF
   -s SUFFIX_SE, --Suffix_SE SUFFIX_SE
   -s1 SUFFIX_PE_1, --Suffix_PE_1 SUFFIX_PE_1
   -s2 SUFFIX_PE_2, --Suffix_PE_2 SUFFIX_PE_2
